@@ -1,8 +1,8 @@
 * This application uses: 
-    * es6 JavaScript syntax
-    * Angular (4) not AngularJS
+    * ES6 JavaScript syntax. No need underscore.
+    * Angular (4) not AngularJS (1)
     * Bootstrap 4+
-    * native HTML5 <video>
+    * Native HTML5 <video>
 
 * OC's errpr `RESTContent` while writing chunk to output stream.
    * You can ignore this.

@@ -4,7 +4,7 @@
     * Bootstrap 4+
     * Native HTML5 <video>
 
-* OC's errpr `RESTContent` while writing chunk to output stream.
+* OC's error `RESTContent` while writing chunk to output stream.
    * You can ignore this.
    * This is basically just because alfresco is dealing with starting and stopping videos
 

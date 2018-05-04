@@ -57,7 +57,7 @@ P.S. `npm run start` is simply a shortcut for `webpack-dev-server --env.MODE=dev
 
 ## 4. Start up OCMS and open up a media file
 
-You can access your local built OCMS by going to `http://localhost/hpi/`, login with your account, then search and click on a media file. The OAVideo application should show up on the right hand side inside the #divView <div>. Now you are all set. Lastly, when you make changes (html/css/js) in the OAVideo src folder, the console Webpack should be able to pick up the changes and reload the page automatically for you.
+You can access your local built OCMS by going to `http://localhost/hpi/`, login with your account, then search and click on a media file. The OAVideo application should show up on the right hand side inside the #divView div Now you are all set. Lastly, when you make changes (html/css/js) in the OAVideo src folder, the console Webpack should be able to pick up the changes and reload the page automatically for you.
 
 ## 5. (Optional) Update the httpd.conf file if you want to run OCMS under watch development mode
 

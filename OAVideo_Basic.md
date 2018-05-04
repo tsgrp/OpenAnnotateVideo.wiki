@@ -9,7 +9,7 @@ OAVideo is configured out of the box to allow Annotations on videos and audios u
 * MP3
 * *More supported formats are coming soon.
 
-## How OAVideo convert its media formats?
+## How OAVideo converts its media formats?
 
 We use [FFmpeg](http://www.ffmpeg.org/) as the free tool to convert different media file formats to the web standards one so browsers can understand without any 3rd party library which costs issues sometimes.
 

@@ -13,8 +13,8 @@ We recommend using [Nodist](https://github.com/marcelklehr/nodist). It is a natu
 ## 2. Installing AngularCLI / Webpack
 
 After you have node and npm installed, please run `npm install -g @angular/cli` in console.
-Above command does not just install angular itself, it also install all other Angular related and must-have dependencies such as Webpack and angular compiler.
+The above command does not just install angular itself, it also installs all other Angular related and must-have dependencies such as Webpack and angular compiler.
 
 ## 3. Installing OAVideo application dependencies
 
-After checking out the code, remember to first run `npm install` under the root OAVideo folder (you should be able to see the package.json file) to install all the needed dependencies before doing anything.
+After checking out the code, remember to first run `npm install` under the root OAVideo folder to install all the needed dependencies before doing anything (you should be able to see the package.json file).

@@ -13,6 +13,7 @@
    * Go into views, insurance, docviewer
    * Disable video.js, enable (or disable and re-enable) video annotation 
    * save config
+   * refresh HPI
 
 * If you cannot make annotations with a screen shot in them:
    * It is caused by: ... ${ FFMPEG }

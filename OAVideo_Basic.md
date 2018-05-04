@@ -11,7 +11,7 @@ OAVideo is configured out of the box to allow Annotations on videos and audios u
 
 ## How OAVideo converts its media formats?
 
-We use [FFmpeg](http://www.ffmpeg.org/) as the free tool to convert different media file formats to the web standards one so browsers can understand without any 3rd party library which costs issues sometimes.
+We use the free tool [FFmpeg](http://www.ffmpeg.org/) to convert different media file formats to the web standard so browsers can interpret the media formats without any 3rd party library which can cause issues sometimes.
 
 If it is needed, Amazon AWS has a cloud based media trans-coding service called [Amazon Elastic Transcoder](https://aws.amazon.com/elastictranscoder/) which provides a comprehensive suite of advanced transcoding features.
 
